@@ -40,3 +40,7 @@ az acr repository list -n $cr_name
 
 * In the **Monitoring** tab click **Add/Modify** and select the Application Insights resource that is connected to the Webapp
 
+* On all the other tabs, provide the desired values
+
+* Create and run the load test
+
