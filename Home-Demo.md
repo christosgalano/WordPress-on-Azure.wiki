@@ -1,0 +1,1 @@
+[[https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/wordpress-on-azure.png|alt=WordPress-on-Azure]]
