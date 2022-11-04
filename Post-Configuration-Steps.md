@@ -36,7 +36,7 @@ az acr repository list -n $cr_name
 
 * On the **Upload a JMeter script** click on **Create**
 
-* For the **Test Plan** provide the **tests/lt_wordpress.jmx**
+* For the **Test Plan** provide the **tests/load_test_wordpress.jmx**
 
 * In the **Monitoring** tab click **Add/Modify** and select the Application Insights resource that is connected to the Webapp
 
