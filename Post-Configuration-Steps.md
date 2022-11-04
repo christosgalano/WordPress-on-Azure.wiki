@@ -22,11 +22,11 @@ az acr import -n $cr_name --source docker.io/library/wordpress:latest --image wo
 az acr repository list -n $cr_name
 ```
 
-## Active the Application Insights plugin
+## Activate the Application Insights plug-in
 
 * Login to WordPress
 
-* Go to Plugins and activate the **Application Insights** plugin
+* Go to Plugins and activate the **Application Insights** plug-in
 
 * Go to **Settings -> Application Insights** and set the Instrumentation Key
 
