@@ -1,5 +1,3 @@
-# Post-Configuration Steps
-
 ## Download database certificate in Kudo environment
 
 * Go to <https://{{app-service-name}}.scm.azurewebsites.net/DebugConsole>
