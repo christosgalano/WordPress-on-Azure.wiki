@@ -1,4 +1,4 @@
-<img src="https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/wordpress-on-azure.png" width="100%" height="400" alt="WordPress-on-Azure">
+<img src="https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/wordpress-on-azure.png" width="100%" height="50%" alt="WordPress-on-Azure">
 <br>
 <br>
 
