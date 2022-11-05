@@ -1,6 +1,4 @@
-![WordPress-on-Azur](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnewhelptech.wordpress.com%2F2019%2F06%2F02%2Fstep-by-step-how-to-create-a-wordpress-website-in-microsoft-azure%2F&psig=AOvVaw0eqx2Mb9PpXozGPHKEP5Wn&ust=1667757625054000&source=images&cd=vfe&ved=2ahUKEwjp5OK3z5f7AhVFhv0HHQBbCYYQjRx6BAgAEAw)
-
-<img src="https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/wordpress-on-azure.png" width="60%" height="400" alt="WordPress-on-Azure">
+<img src="https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/wordpress-on-azure.png" width="100%" height="400" alt="WordPress-on-Azure">
 <br>
 <br>
 
