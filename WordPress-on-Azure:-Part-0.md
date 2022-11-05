@@ -13,3 +13,5 @@ Hello fellow Azure-enthusiasts. I suppose more or less all of us have heard abou
 * [**Part 3: Deployment**](Part-3-Deployment.md)
 
 * [**Part 4: Monitoring and Testing**](Part-4-Monitoring-and-Testing.md)
+
+* [**Part 0: Introduction**](https://en.wikipedia.org/wiki/WordPress)
