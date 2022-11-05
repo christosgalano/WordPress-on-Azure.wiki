@@ -1,1 +1,1 @@
-dsad
+![Deployment](https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/deployment.jpg)
