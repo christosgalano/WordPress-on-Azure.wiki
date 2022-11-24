@@ -1,4 +1,4 @@
-Hello, fellow Azure-enthusiasts! In today’s blog post we examine the code that will be used to deploy our [infrastructure](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-1-%E2%80%90-Architecture).
+(https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-1-%E2%80%90-Architecture).
 
 ![bicep](https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/bicep.png)
 
