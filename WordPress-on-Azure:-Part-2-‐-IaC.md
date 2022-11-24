@@ -1,5 +1,3 @@
-(https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-1-%E2%80%90-Architecture).
-
 ![bicep](https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/bicep.png)
 
 Bicep is being used for the IaC; all the templates/modules are available in the **bicep/** folder.
