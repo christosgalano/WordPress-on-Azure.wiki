@@ -8,7 +8,7 @@ Hello fellow Azure-enthusiasts. I suppose more or less all of us have heard abou
 
 * [**Part 1: Architecture**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-1-%E2%80%90-Architecture)
 
-* **Part 2: Infrastructure as Code**
+* [**Part 2: Infrastructure as Code**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-2---IaC)
 
 * **Part 3: Deployment**
 
