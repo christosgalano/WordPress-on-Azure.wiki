@@ -1,5 +1,3 @@
-Hello, fellow Azure enthusiasts! In today’s blog post, we look into the Azure architecture of our WordPress deployment.
-
 ![Infrastructure](https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/infrastructure.jpg)
 
 ## Overview
@@ -44,4 +42,4 @@ That pretty much covers the details of our architecture. In the next part, we ar
 
 **Previous parts:**
 
-* [**Part 0: Introduction**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-0-%E2%80%90-Introduction)
+* [**Part 0: Introduction**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-2-%E2%80%90-IaC)
