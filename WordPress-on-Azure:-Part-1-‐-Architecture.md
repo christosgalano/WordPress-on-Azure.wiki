@@ -42,4 +42,4 @@ That pretty much covers the details of our architecture. In the next part, we ar
 
 **Previous parts:**
 
-* [**Part 0: Introduction**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-2-%E2%80%90-IaC)
+* [**Part 0: Introduction**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-0-%E2%80%90-Introduction)
