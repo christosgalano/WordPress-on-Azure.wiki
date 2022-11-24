@@ -38,7 +38,7 @@ That pretty much covers the details of our architecture. In the next part, we ar
 
 **Next part:**
 
-* [**Part 2: Infrastructure as Code**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-2---IaC)
+* [**Part 2: Infrastructure as Code**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-2-%E2%80%90-IaC)
 
 **Previous parts:**
 
