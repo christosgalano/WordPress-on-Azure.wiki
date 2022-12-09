@@ -294,7 +294,7 @@ That about sums up the code modules. In the following part, we will deploy our i
 
 **Next part:**
 
-* **Part 3: Deployment**
+* [**Part 3: Deployment**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-3-%E2%80%90-Deployment)
 
 **Previous parts:**
 
