@@ -1,6 +1,6 @@
 # WordPress on Azure: Part 3 - Deployment
 
-Hello, fellow Azure enthusiasts! In today’s blog post, we look into the deployment of our [Azure infrastructure](Part-1-Architecture.md) and some post-configuration steps.
+Hello, fellow Azure enthusiasts! In today’s blog post, we look into the deployment of our [Azure infrastructure](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-1-%E2%80%90-Architecture) and some post-configuration steps.
 
 ![deployment](https://github.com/christosgalano/WordPress-on-Azure/blob/main/images/deployment.jpg)
 
