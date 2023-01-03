@@ -102,7 +102,7 @@ So we deployed our infrastructure and completed the essential post-configuration
 
 **Next part:**
 
-* **Part 4: Monitoring & Testing**
+* [**Part 4: Monitoring & Testing**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-4-%E2%80%90-Monitoring-&-Testing)
 
 **Previous parts:**
 
