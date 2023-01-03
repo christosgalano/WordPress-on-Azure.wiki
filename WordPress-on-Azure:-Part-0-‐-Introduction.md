@@ -12,5 +12,5 @@ Hello fellow Azure-enthusiasts. I suppose more or less all of us have heard abou
 
 * [**Part 3: Deployment**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-3-%E2%80%90-Deployment)
 
-* **Part 4: Monitoring and Testing**
+* [**Part 4: Monitoring and Testing**](https://github.com/christosgalano/WordPress-on-Azure/wiki/WordPress-on-Azure:-Part-4-%E2%80%90-Monitoring-&-Testing)
 
